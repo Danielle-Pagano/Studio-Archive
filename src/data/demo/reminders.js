@@ -1,0 +1,42 @@
+export const reminders = [
+  {
+    id: 'reminder-001',
+    title: 'Finalize Riverfront application images',
+    type: 'Application Deadline',
+    dueDate: '2026-05-10',
+    relatedItem: 'Riverfront Biennial',
+    status: 'Not Started',
+  },
+  {
+    id: 'reminder-002',
+    title: 'Email Maya COA draft',
+    type: 'Collector Follow-up',
+    dueDate: '2026-04-25',
+    relatedItem: 'Maya Chen',
+    status: 'In Progress',
+  },
+  {
+    id: 'reminder-003',
+    title: 'Pickup Holding Weather from North Loop',
+    type: 'Artwork Pickup',
+    dueDate: '2026-06-29',
+    relatedItem: 'Holding Weather',
+    status: 'Not Started',
+  },
+  {
+    id: 'reminder-004',
+    title: 'Update website with sold work',
+    type: 'Website Update',
+    dueDate: '2026-04-20',
+    relatedItem: 'Index of Bloom',
+    status: 'Overdue',
+  },
+  {
+    id: 'reminder-005',
+    title: 'Send thank-you note to Linden House',
+    type: 'Gallery Follow-up',
+    dueDate: '2026-04-18',
+    relatedItem: 'Lena Brooks',
+    status: 'Done',
+  },
+];

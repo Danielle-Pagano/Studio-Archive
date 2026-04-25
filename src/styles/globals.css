@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --color-canvas: #f3eee6;
+  --color-surface: rgba(244, 239, 231, 0.88);
+  --color-surface-alt: rgba(236, 230, 220, 0.95);
+  --color-panel: var(--color-surface);
+  --color-panel-strong: var(--color-surface-alt);
+  --color-line: rgba(53, 42, 31, 0.12);
+  --color-line-strong: rgba(53, 42, 31, 0.2);
+  --color-ink: #211a15;
+  --color-muted: #6a5f54;
+  --color-accent-soft: rgba(171, 136, 98, 0.16);
+  --color-accent-strong: #7a5431;
+  --color-cream: #faf6f0;
+  --color-blue-soft: rgba(123, 146, 170, 0.16);
+  font-family: 'Inter', sans-serif;
+  color: var(--color-ink);
+  background:
+    linear-gradient(180deg, rgba(255, 253, 249, 0.55), rgba(243, 238, 230, 0.55)),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 41px,
+      rgba(53, 42, 31, 0.025) 41px,
+      rgba(53, 42, 31, 0.025) 42px
+    ),
+    var(--color-canvas);
+}
+
+@theme {
+  --font-display: 'Instrument Serif', serif;
+  --font-sans: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--color-canvas);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0;
+  color: var(--color-ink);
+  text-rendering: optimizeLegibility;
+}
+
+button {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
